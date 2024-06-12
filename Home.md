@@ -5,3 +5,6 @@ In wiki page, I would like to share some of my initial idea about how to integra
 
 # Attention
 In attention mechanism, the expression profile could be encoded as feature space and thus embedding into gene embedding, which is the input of the self-attention blocks. The QKV matrix will be multiplied by the gene-embedding.
+
+# Graph Attention Networks
+The graph attention mechanism is used to incorporate the neighbor node information, which means in the next layer the output of the current node as well as the neighbor node account for the input features.
